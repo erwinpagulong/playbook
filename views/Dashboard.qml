@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import "../components"
 
 // This coin at a glance: the price, the bias, the conviction, the best
@@ -133,13 +134,13 @@ Item {
   }
 
   // ---- theme
-  readonly property color fg: app ? app.foreground : Color.foreground
-  readonly property color dim: app ? app.dim : Color.foreground
-  readonly property color dimmer: app ? app.dimmer : Color.foreground
-  readonly property color accent: app ? app.accent : Color.accent
-  readonly property color urgent: app ? app.urgent : Color.urgent
-  readonly property color bullish: app ? app.bullish : Color.accent
-  readonly property color bearish: app ? app.bearish : Color.urgent
+  readonly property color fg: app ? app.foreground : Commons.Color.foreground
+  readonly property color dim: app ? app.dim : Commons.Color.foreground
+  readonly property color dimmer: app ? app.dimmer : Commons.Color.foreground
+  readonly property color accent: app ? app.accent : Commons.Color.accent
+  readonly property color urgent: app ? app.urgent : Commons.Color.urgent
+  readonly property color bullish: app ? app.bullish : Commons.Color.accent
+  readonly property color bearish: app ? app.bearish : Commons.Color.urgent
   readonly property string ff: app ? app.fontFamily : Style.font.family
 
   function num(v, digits) {

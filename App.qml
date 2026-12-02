@@ -3,6 +3,7 @@ import QtQuick.Layouts
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // The application. The shell loads this Item when the panel is opened and
@@ -20,10 +21,10 @@ Item {
   readonly property string pluginId: manifest && manifest.id ? String(manifest.id) : "windong.cryptoplaybook"
 
   // ---- theme tokens, derived so the app follows whatever theme is running
-  readonly property color foreground: Color.foreground
-  readonly property color background: Color.background
-  readonly property color accent: Color.accent
-  readonly property color urgent: Color.urgent
+  readonly property color foreground: Commons.Color.foreground
+  readonly property color background: Commons.Color.background
+  readonly property color accent: Commons.Color.accent
+  readonly property color urgent: Commons.Color.urgent
   readonly property color cardBorder: Style.normalBorderColor
   readonly property color dim: Qt.rgba(
     foreground.r * 0.68 + background.r * 0.32,

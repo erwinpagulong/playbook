@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // The glance: live prices and biases for every configured coin, read from the
@@ -17,9 +18,9 @@ BarWidget {
   readonly property string addr: setting("addr", "127.0.0.1:8099")
   readonly property int refreshSec: Math.max(5, Number(setting("refreshSec", 30)))
 
-  readonly property color foreground: bar ? bar.barForeground : Color.foreground
-  readonly property color accent: Color.accent
-  readonly property color urgent: Color.urgent
+  readonly property color foreground: bar ? bar.barForeground : Commons.Color.foreground
+  readonly property color accent: Commons.Color.accent
+  readonly property color urgent: Commons.Color.urgent
   readonly property bool built: !!service && service.built === true
   readonly property bool running: !!service && service.running === true
 
