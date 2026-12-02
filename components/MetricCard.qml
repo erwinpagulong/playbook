@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // One headline figure for the dashboard's stat row: a small-caps label, the
 // value, and a line of subtext underneath. `tone` tints the value (long is
@@ -11,10 +12,10 @@ Rectangle {
   property string label: ""
   property string value: "—"
   property string sub: ""
-  property color tone: app ? app.foreground : Color.foreground
+  property color tone: app ? app.foreground : Commons.Color.foreground
 
-  readonly property color dim: app ? app.dim : Color.foreground
-  readonly property color dimmer: app ? app.dimmer : Color.foreground
+  readonly property color dim: app ? app.dim : Commons.Color.foreground
+  readonly property color dimmer: app ? app.dimmer : Commons.Color.foreground
   readonly property string ff: app ? app.fontFamily : Style.font.family
 
   radius: Style.cornerRadius

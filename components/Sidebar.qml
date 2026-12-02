@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // The rail on the left: brand, the numbered sections, the quick action and
@@ -18,9 +19,9 @@ Item {
   readonly property bool generating: app && Array.isArray(app.generating) && app.generating.length > 0
 
   // ---- theme tokens, derived so the rail follows whatever theme is running
-  readonly property color foreground: Color.foreground
-  readonly property color background: Color.background
-  readonly property color accent: Color.accent
+  readonly property color foreground: Commons.Color.foreground
+  readonly property color background: Commons.Color.background
+  readonly property color accent: Commons.Color.accent
   readonly property color cardBorder: Style.normalBorderColor
   readonly property color dim: Qt.rgba(
     foreground.r * 0.68 + background.r * 0.32,
